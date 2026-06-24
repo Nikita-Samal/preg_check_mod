@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630024079509",
+    "project_id": "pregchcek",
+    "storage_bucket": "pregchcek.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630024079509:android:deee75e06d3662980af39c",
+        "android_client_info": {
+          "package_name": "com.example.preg_check_mod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKGZOEpLBpcTLJy9No_UuDHZX7rZDdYDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
